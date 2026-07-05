@@ -1,19 +1,34 @@
+<%*
+const name = await tp.system.prompt("Business Name")
+const industry = await tp.system.prompt("Industry")
+const city = await tp.system.prompt("City")
+const owner = await tp.system.prompt("Owner / Contact Person")
+const website = await tp.system.prompt("Website (optional)")
+const instagram = await tp.system.prompt("Instagram (optional)")
+const phone = await tp.system.prompt("Phone (optional)")
+const priority = await tp.system.suggester(
+    ["High", "Medium", "Low"],
+    ["High", "Medium", "Low"]
+)
+
+await tp.file.rename(name)
+_%>
 ---
 type: business
 status: prospect
 created: <% tp.date.now("YYYY-MM-DD") %>
 updated: <% tp.date.now("YYYY-MM-DD") %>
 
-industry:
-priority:
-city:
-owner:
-website:
-instagram:
-phone:
+industry: "<% industry %>"
+priority: "<% priority %>"
+city: "<% city %>"
+owner: "<% owner %>"
+website: "<% website %>"
+instagram: "<% instagram %>"
+phone: "<% phone %>"
 ---
 
-# <% tp.file.title %>
+# <% name %>
 
 > One sentence describing the business.
 
@@ -21,27 +36,29 @@ phone:
 
 ## 📍 Overview
 
-**Industry::**
-**Location::**
-**Owner::**
-**Contact::**
-**Website::**
-**Instagram::**
+**Industry:** <% industry %>  
+**Location:** <% city %>  
+**Owner:** <% owner %>  
+**Phone:** <% phone %>  
+**Website:** <% website %>  
+**Instagram:** <% instagram %>
 
 ---
 
 ## 🎯 Business
 
-**Primary Service::**
-**Target Audience::**
-**USP (Why customers choose them?)::**
+**Primary Service:**
+
+**Target Audience:**
+
+**USP (Why customers choose them?):**
 
 ---
 
 ## 📢 Digital Presence
 
 - [ ] Website
-- [ ] Google Business
+- [ ] Google Business Profile
 - [ ] Instagram
 - [ ] Facebook
 - [ ] YouTube
@@ -53,8 +70,8 @@ phone:
 ## 💼 Services We Can Offer
 
 - [ ] Website
-- [ ] Social Media Management
 - [ ] Branding
+- [ ] Social Media Management
 - [ ] Performance Marketing
 - [ ] SEO
 - [ ] Software Development
@@ -63,30 +80,33 @@ phone:
 
 ---
 
-## 🚀 Current Opportunity
+## 🚀 Opportunity Assessment
 
-**Priority::** ⭐⭐⭐☆☆
+**Priority:** <% priority %>
 
-**Biggest Problem::**
+**Biggest Problem:**
 
-**Quick Win::**
+**Quick Win:**
 
-**Estimated Value::**
+**Estimated Project Value:**
 
----
-
-## 🔗 Related Notes
-
-- [[Marketing]]
-- [[Social Media]]
-- [[Offers]]
-- [[Website]]
-- [[Software]]
-- [[Meetings]]
+**Next Action:**
 
 ---
 
-## 📝 Notes
+## 📝 Meeting Notes
+
+### First Impression
+
+### Pain Points
+
+### Proposed Solution
+
+### Follow-up
+
+---
+
+## 📝 General Notes
 
 ```
 ```

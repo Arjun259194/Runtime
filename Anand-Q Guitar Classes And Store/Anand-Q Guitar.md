@@ -78,10 +78,7 @@ phone:
 
 - [[Marketing]]
 - [[Social Media]]
-- [[Offers]]
 - [[Website]]
-- [[Software]]
-- [[Meetings]]
 
 ---
 

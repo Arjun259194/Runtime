@@ -1,31 +1,34 @@
+<%*
+const title = await tp.system.prompt("Video Title")
+const channel = await tp.system.prompt("Channel Name")
+const url = await tp.system.prompt("YouTube URL")
+const tags = await tp.system.prompt("Tags (comma separated)", "youtube")
+await tp.file.rename(title)
+_%>
 ---
 type: video
-channel:
-url:
-tags:
+channel: "<% channel %>"
+url: "<% url %>"
+tags: [<% tags.split(",").map(t => `"${t.trim()}"`).join(", ") %>]
 date: <% tp.date.now("YYYY-MM-DD") %>
 ---
 
-# <% tp.file.title %>
+# [[Videos]]
+
+# <% title %>
 
 ```vid
-
-
-
-<% tp.frontmatter.url %>
-
-
-
+<% url %>
 ```
 
-**Channel:** <% tp.frontmatter.channel %>
-**URL:** <% tp.frontmatter.url %>
+**Channel:** <% channel %>  
+**URL:** <% url %>
 
 ---
 
 ## Summary
 
-
+Write a short summary of the video.
 
 ---
 
@@ -40,10 +43,11 @@ date: <% tp.date.now("YYYY-MM-DD") %>
 ## Description
 
 ```
+Paste the video's description here.
 ```
 
 ---
 
 ## Notes
 
-- 
+-

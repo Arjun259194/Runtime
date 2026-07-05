@@ -1,0 +1,1 @@
+A **Shot sequence** is collection of small same length shots that are arranged in an order to give you story a ==fast moving flow== and ==make your video engaging==. 

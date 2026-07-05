@@ -49,9 +49,93 @@
               "icon": "lucide-file",
               "title": "Website"
             }
+          },
+          {
+            "id": "8ae85d86faf18292",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Master Pool/Website.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Website"
+            }
+          },
+          {
+            "id": "66e5d4099b6033a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Film Making/Shot Sequence.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Shot Sequence"
+            }
+          },
+          {
+            "id": "7f00d6facbf17099",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Film Making/The Power of SIMPLE Editing.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Power of SIMPLE Editing"
+            }
+          },
+          {
+            "id": "38918169d4c1e77d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templates/Business Template.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Business Template"
+            }
+          },
+          {
+            "id": "b258cee58756e079",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templates/YouTube Video.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "YouTube Video"
+            }
+          },
+          {
+            "id": "816fc7cabbc0f182",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templates/Business Template.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Business Template"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -213,22 +297,29 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "2f525f01198f501c",
+  "active": "38918169d4c1e77d",
   "lastOpenFiles": [
-    "Master Pool/Master Pool Potensial.canvas",
-    "Master Pool/Professional Sports.md",
-    "Master Pool/Master Pool.md",
-    "Master Pool/Master Pool Business.md",
-    "Untitled.md",
-    "Master Pool/Website.md",
-    "Anand-Q Guitar Classes And Store/Anand-Q Guitar.md",
-    "Mahesana - City and District Profile.md",
-    "Templates/Business Template.md",
-    "Master Pool/Master Pool Social media.md",
-    "Film Making/The Basics of Cinematography - Filmmaking for Beginners by Camp films.md",
+    "YouTube/How he went from YouTube addict to studing 12 hours a day.md",
     "Templates/YouTube Video.md",
-    "Templates/Template Guide.md",
+    "Untitled.md",
+    "Vidoes.md",
+    "YouTube",
+    "Film Making/The Power of SIMPLE Editing.md",
+    "Templates/Business Template.md",
+    "Film Making/Sound design.md",
+    "Anand-Q Guitar Classes And Store/Anand-Q Guitar.md",
+    "Film Making/Shot Sequence.md",
+    "Film Making/The Basics of Cinematography - Filmmaking for Beginners by Camp films.md",
+    "Master Pool/Website.md",
+    "Master Pool/Business.md",
+    "Master Pool/Master Pool.md",
     "Brands.md",
+    "Master Pool/Potensial Graph.canvas",
+    "Master Pool/Social media.md",
+    "NEET-PG-Obsidian-Vault.zip",
+    "Master Pool/Professional Sports.md",
+    "Mahesana - City and District Profile.md",
+    "Templates/Template Guide.md",
     "Anand-Q Guitar Classes And Store",
     "Anand-Q Guitar Classes And Store.md",
     "Templates",

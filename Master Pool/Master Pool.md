@@ -10,8 +10,8 @@
 
 # Enteties
 1. [[Website| Website]]
-2. [[Master Pool Business | Buisiness]]
-3. [[Master Pool Social media | Social Media]]
-4. [[Master Pool Potensial.canvas|Potential]]
+2. [[Business| Buisiness]]
+3. [[Social media| Social Media]]
+4. [[Potensial Graph.canvas|Potential]]
 
 # Direction
