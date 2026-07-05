@@ -9,7 +9,9 @@
 - [?] Uses BSNL MOBILE number?
 
 # Enteties
-1. [[Master Pool Website | Website]]
+1. [[Website| Website]]
 2. [[Master Pool Business | Buisiness]]
 3. [[Master Pool Social media | Social Media]]
-4. 
+4. [[Master Pool Potensial.canvas|Potential]]
+
+# Direction

@@ -1,1 +1,8 @@
-{}
+{
+  "showLineNumber": false,
+  "autoPairBrackets": true,
+  "autoPairMarkdown": false,
+  "tabSize": 2,
+  "showInlineTitle": true,
+  "alwaysUpdateLinks": true
+}
