@@ -4,7 +4,7 @@
 - [i] Open 24 hour 7 days 
 
 ### Owner
-- [i]  **Name**: Gorav 
+- [i]  **Name**: Gorav  (unknown surname)
 - [ ] **Instagram**: 
 - [?] Uses BSNL MOBILE number?
 
@@ -13,5 +13,3 @@
 2. [[Business| Buisiness]]
 3. [[Social media| Social Media]]
 4. [[Potensial Graph.canvas|Potential]]
-
-# Direction

@@ -8,32 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "4f7f90e65e514c2a",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "graph",
-              "state": {},
-              "pinned": true,
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
             "id": "d7d0e7021dce189c",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Master Pool/Master Pool Potensial.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
+                "file": "Master Pool/Website.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Master Pool Potensial"
+              "icon": "lucide-file",
+              "title": "Website"
             }
           },
           {
@@ -98,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/Business Template.md",
+                "file": "Marketing/Decoy Effect.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Business Template"
+              "title": "Decoy Effect"
             }
           },
           {
@@ -134,8 +119,7 @@
               "title": "Business Template"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -147,6 +131,7 @@
       {
         "id": "82c3f94e57664d9c",
         "type": "tabs",
+        "dimension": 60.526315789473685,
         "children": [
           {
             "id": "2f525f01198f501c",
@@ -189,6 +174,28 @@
             }
           }
         ]
+      },
+      {
+        "id": "788b8a660183bf11",
+        "type": "tabs",
+        "dimension": 39.473684210526315,
+        "children": [
+          {
+            "id": "ec3c042a6e77d4ac",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Master Pool/Website.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Website"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
@@ -201,13 +208,25 @@
       {
         "id": "0eac8d21ffd456fe",
         "type": "tabs",
+        "dimension": 43.34916864608076,
         "children": [
           {
-            "id": "9dc3acfb37759213",
+            "id": "90fc02a3a9f95424",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "d13a08f7a6efe127",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Master Pool/Website.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -217,24 +236,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Website"
             }
           },
           {
-            "id": "4b6ebbeefa7f98cf",
+            "id": "59877f4f38795347",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Master Pool/Website.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from Website"
             }
           },
           {
-            "id": "9c0796aadbcfd7ec",
+            "id": "73f30cefcd80e135",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -249,7 +269,7 @@
             }
           },
           {
-            "id": "fe4c85ac4cf5b74e",
+            "id": "b77cf19df3920465",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -261,27 +281,31 @@
               "icon": "lucide-archive",
               "title": "All properties"
             }
-          },
+          }
+        ]
+      },
+      {
+        "id": "0c9a5ad72e0c7ded",
+        "type": "tabs",
+        "dimension": 56.65083135391924,
+        "children": [
           {
-            "id": "ec3c042a6e77d4ac",
+            "id": "4f7f90e65e514c2a",
             "type": "leaf",
+            "pinned": true,
             "state": {
-              "type": "outline",
-              "state": {
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "Outline"
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 414.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -297,40 +321,44 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "38918169d4c1e77d",
+  "active": "d7d0e7021dce189c",
   "lastOpenFiles": [
+    "Master Pool/Business.md",
+    "Master Pool/Professional Sports.md",
+    "Master Pool/Equipment and custame tools.md",
+    "Master Pool/Social media.md",
+    "Master Pool/Website.md",
+    "Weekly/2026-W28.md",
+    "Date/2026-07-07.md",
+    "Weekly",
+    "2026-W28.md",
+    "Master Pool/Master Pool.md",
+    "Date",
+    "2026-07-07.md",
+    "YouTube/The Power of SIMPLE Editing.md",
+    "YouTube/The Basics of Cinematography - Filmmaking for Beginners by Camp films.md",
     "YouTube/How he went from YouTube addict to studing 12 hours a day.md",
+    "YouTube/Master 80% of Antigravity in 25 minutes (You’ll beat Everyone).md",
+    "Videos.md",
+    "Videos.md",
     "Templates/YouTube Video.md",
-    "Untitled.md",
-    "Vidoes.md",
-    "YouTube",
-    "Film Making/The Power of SIMPLE Editing.md",
+    "Brands.md",
+    "Marketing/Decoy Effect.md",
+    "Master Pool/Potensial Graph.canvas",
+    "Marketing",
     "Templates/Business Template.md",
+    "YouTube",
     "Film Making/Sound design.md",
     "Anand-Q Guitar Classes And Store/Anand-Q Guitar.md",
     "Film Making/Shot Sequence.md",
-    "Film Making/The Basics of Cinematography - Filmmaking for Beginners by Camp films.md",
-    "Master Pool/Website.md",
-    "Master Pool/Business.md",
-    "Master Pool/Master Pool.md",
-    "Brands.md",
-    "Master Pool/Potensial Graph.canvas",
-    "Master Pool/Social media.md",
     "NEET-PG-Obsidian-Vault.zip",
-    "Master Pool/Professional Sports.md",
     "Mahesana - City and District Profile.md",
     "Templates/Template Guide.md",
     "Anand-Q Guitar Classes And Store",
     "Anand-Q Guitar Classes And Store.md",
     "Templates",
-    "Mandal-Becharaji Investment Region / Auto-EV Supply Chain.md",
     "Film Making",
     "Mandal-Becharaji Investment Region ",
-    "Mehsana Influencers.md",
-    "Website Audit Template for Local Mehsana Businesses.md",
-    "Tools and Gears.md",
-    "Mehsana.md",
-    "Master Pool",
-    "Welcome.md"
+    "Master Pool"
   ]
 }

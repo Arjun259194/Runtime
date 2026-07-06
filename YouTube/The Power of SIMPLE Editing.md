@@ -5,8 +5,9 @@ url: https://youtu.be/pdLEHfkwgV8?si=_fBEJP447_urlbxS
 tags:
   - editing
 date: 2026-07-05
+status: watched
 ---
-# [[Vidoes]]
+# [[Videos]]
 ## The Power of SIMPLE Editing
 
 ```vid

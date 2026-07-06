@@ -10,6 +10,7 @@ type: video
 channel: "<% channel %>"
 url: "<% url %>"
 tags: [<% tags.split(",").map(t => `"${t.trim()}"`).join(", ") %>]
+status: #watchlist
 date: <% tp.date.now("YYYY-MM-DD") %>
 ---
 

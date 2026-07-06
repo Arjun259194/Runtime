@@ -6,6 +6,7 @@ tags:
   - filmmaking
   - videography
 date: 2026-07-05
+status: Unfinished
 ---
 
 # The Basics of Cinematography - Filmmaking for Beginners by Camp films

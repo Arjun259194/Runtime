@@ -6,6 +6,7 @@ tags:
   - study
   - self-help
 date: 2026-07-06
+status: watchlist
 ---
 
 # [[Videos]]
