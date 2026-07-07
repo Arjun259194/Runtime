@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Master Pool/Website.md",
-                "mode": "preview",
+                "file": "Notes/Daily/2026-07-07.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Website"
+              "title": "2026-07-07"
+            }
+          },
+          {
+            "id": "9758e0514cf78922",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Scripts/Script Ideas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Script Ideas"
             }
           },
           {
@@ -119,7 +133,8 @@
               "title": "Business Template"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -186,13 +201,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Master Pool/Website.md",
+                "file": "Scripts/Script Ideas.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Website"
+              "title": "Outline of Script Ideas"
             }
           }
         ]
@@ -321,13 +336,24 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "d7d0e7021dce189c",
+  "active": "9758e0514cf78922",
   "lastOpenFiles": [
+    "Notes/Daily/2026-07-07.md",
+    "Scripts/Script Ideas.md",
+    "Scripts/Shot Films/SCHOOL.md",
+    "Scripts/Shot Films",
+    "Templates/Script Template.md",
+    "Script/Shot Films/SCHOOL.md",
+    "Script/Shot Films",
+    "Script",
+    "Master Pool/Website.md",
+    "Notes/Daily",
+    "Notes",
+    "Scripts",
     "Master Pool/Business.md",
     "Master Pool/Professional Sports.md",
     "Master Pool/Equipment and custame tools.md",
     "Master Pool/Social media.md",
-    "Master Pool/Website.md",
     "Weekly/2026-W28.md",
     "Date/2026-07-07.md",
     "Weekly",
@@ -348,17 +374,6 @@
     "Marketing",
     "Templates/Business Template.md",
     "YouTube",
-    "Film Making/Sound design.md",
-    "Anand-Q Guitar Classes And Store/Anand-Q Guitar.md",
-    "Film Making/Shot Sequence.md",
-    "NEET-PG-Obsidian-Vault.zip",
-    "Mahesana - City and District Profile.md",
-    "Templates/Template Guide.md",
-    "Anand-Q Guitar Classes And Store",
-    "Anand-Q Guitar Classes And Store.md",
-    "Templates",
-    "Film Making",
-    "Mandal-Becharaji Investment Region ",
-    "Master Pool"
+    "Film Making/Sound design.md"
   ]
 }
